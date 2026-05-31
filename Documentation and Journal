@@ -1,0 +1,17 @@
+A1C aka All in One calculator should serve multiple functions in order to best help it's user. This calculator will be designed with the intent that it allows it's users to solve academic problems predominantly in math or chemistry topics without having to use multiple devices, switch tabs, or ask for outside human assistance. The functions are as follows
+1. Serve as a Regular TI 84 Calculator.
+2. A camera that can take pictures (maybe videos)
+3. A flashlight embedded next to the camera
+3. An AI model of some sorts that is offline.
+4. Be able to solve problems using the photos from the camera that was fed to the AI model.
+5. An educational mode which focuses on teaching concepts back to the user in a scaffolding way helping them with their learning.
+6. An answer mode for quick answer checking and limited time
+7. Can type in problems manually if camera is compromised, unable to be used, or the AI model isn't reading the pictures accurately.
+
+**Background**
+For my math classes in school, I often had to use my phone, chatgpt/claude, and a digitial web version of homework in order to independently problem solve when I was alone and didn't have outside help from teachers, tutors, or my peers. This was often quite inefficient, took too much time, and I got frustrated from having to use so many different things in order to finish my homework. I would first try the homework on my own using the paper version my teacher gave us. After that, when I got stuck for too long I would take a photo and ask claude or chatgpt to help me solve it. Sometimes I would bring up a digital web version of the homework to take screenshots from my computer so the AI could see the problems more clearly. This was a multistep process and it would be kind of inefficient. Furthermore, if I didn't have access to my computer then I would have to try and ask AI for help from my phone or couldn't use it at all so I was just stuck permanently. To be clear, my teachers permitted AI for problem solving when we were stuck and didn't have peer help. Of course we had to try the problems ourselves first for a while before seeking outside tools. My solution to this wide range of problems and inefficiencies is to create an A1C that does each of these functions.
+
+**Research**
+First, I conducted preliminary research to find out if some device similar to my A1C
+
+
